@@ -20,6 +20,9 @@ const Vocabulary = sequelize.define('Vocabulary', {
         type: DataTypes.TEXT,
         allowNull: false
     },
+    definitionEnglish: {
+        type: DataTypes.TEXT
+    },
     context: {
         type: DataTypes.TEXT
     },

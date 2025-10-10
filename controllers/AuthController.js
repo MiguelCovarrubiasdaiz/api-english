@@ -32,6 +32,7 @@ class AuthController {
       const { email, password } = req.body;
 
 
+
       const result = await this.authService.login({ email, password });
 
       res.json({
